@@ -1,0 +1,6 @@
+{
+  "name": "Controle Financeiro Skate Academy",
+  "description": "Sistema de controle financeiro, lançamento de receitas, despesas e análise de retorno sobre investimento (ROI) para sua academia de skateboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
